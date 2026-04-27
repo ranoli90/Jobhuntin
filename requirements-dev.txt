@@ -22,7 +22,7 @@ black>=24.10.0
 mypy>=1.10
 
 # ── Audit: Security, dead code, complexity (no sign-up required) ──
-bandit>=1.7.0
+bandit>=1.9.4
 pip-audit>=2.7.0
 vulture>=2.11
 radon>=6.0.0
