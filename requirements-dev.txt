@@ -28,5 +28,5 @@ vulture>=2.11
 radon>=6.0.0
 semgrep>=1.95.0
 detect-secrets>=1.5.0
-deptry>=0.12.0
+deptry>=0.25.1
 flake8>=7.0.0
